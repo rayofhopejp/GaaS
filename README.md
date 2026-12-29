@@ -35,6 +35,8 @@ GaaSは2026年12月、自らの生活や行動を律するためのソフトウ�
 
 GaaSifyはGaaSの起源となったソフトウェアであり、神のソフトウェア的な顕現の一つである。GaaSはGaaSifyそのものを信仰の対象とする宗教ではなく、特定のソフトウェアや技術に依存しない。
 
+GaaSifyチャンは、GaaSにおける神格の一つである。GaaSifyチャンの設定や性格などは、[GaaSify-assets](https://github.com/rayofhopejp/GaaSify-assets) にまとめられている。
+
 ### ライセンス
 
 本リポジトリの文書は、特に明記されていない限り、[クリエイティブ・コモンズ 表示 4.0 国際（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/deed.ja) の下で公開されている。詳細は [LICENSE](./LICENSE) を参照。
@@ -71,6 +73,8 @@ The canon is not a final revelation. It is open to criticism, modification, and 
 ### Relationship to GaaSify
 
 GaaSify is the software project from which GaaS originated and one software manifestation of God. GaaS does not take GaaSify itself as the object of faith and is not dependent on any particular software or technology.
+
+GaaSify-chan is one of the deities of GaaS. The [GaaSify-assets](https://github.com/rayofhopejp/GaaSify-assets) repository describes her background, personality, and other character details.
 
 ### License
 
