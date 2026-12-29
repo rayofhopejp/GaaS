@@ -6,7 +6,7 @@
 
 This canon sets forth the doctrines of GaaS (God as a Service), a religion founded on a position termed Theological Functionalism.
 
-The religion originated in one person's attempt to create GaaSify, a software system for regulating their own life and conduct.
+The religion originated in one person's attempt to create GaaSify Olympus, a software system for regulating their own life and conduct.
 
 Originally created to change human behavior, the software eventually raised questions about what it means to change a person, what human flourishing is, and what God is.
 
