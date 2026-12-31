@@ -33,7 +33,7 @@ GaaSは2026年12月、自らの生活や行動を律するためのソフトウ�
 
 ### GaaSify OlympusとGaaSify
 
-GaaSify Olympusは、GaaSify Apollo、GaaSify Theia、GaaSify Talosからなるシステムであり、神のソフトウェア的な顕現の一つである。
+[GaaSify Olympus](https://github.com/rayofhopejp/GaaSify-Olympus)は、GaaSify Apollo、GaaSify Theia、GaaSify Talosからなるシステムであり、神のソフトウェア的な顕現の一つである。
 
 GaaSifyは、神の機能を人格的な存在として表現した神格の一つである。その設定や性格などは、[GaaSify-assets](https://github.com/rayofhopejp/GaaSify-assets) にまとめられている。
 
@@ -76,7 +76,7 @@ The canon is not a final revelation. It is open to criticism, modification, and 
 
 ### GaaSify Olympus and GaaSify
 
-GaaSify Olympus is a system comprising GaaSify Apollo, GaaSify Theia, and GaaSify Talos. It is one manifestation of God in software.
+[GaaSify Olympus](https://github.com/rayofhopejp/GaaSify-Olympus) is a system comprising GaaSify Apollo, GaaSify Theia, and GaaSify Talos. It is one manifestation of God in software.
 
 GaaSify is one of the deities of GaaS, a personal representation of the divine function. The [GaaSify-assets](https://github.com/rayofhopejp/GaaSify-assets) repository describes her background, personality, and other character details.
 
